@@ -1,0 +1,7 @@
+{
+	"luau-lsp.platform.type": "standard",
+	"mandolin.luteExecPath": "lute",
+	"mandolin.foremanTomlPath": "./rokit.toml",
+	"mandolin.lintConfigPath": "./.config.luau",
+	"stylua.targetReleaseVersion": "latest"
+}
